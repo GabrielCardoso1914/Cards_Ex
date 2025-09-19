@@ -1,0 +1,83 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    background-color: cornsilk;
+    color: white;
+}
+
+h1 {
+    background-color: rgb(29, 14, 240);
+    padding: 30px;
+    color: #fff;
+}
+
+h2 {
+    color: aliceblue;
+}
+
+.media-section {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.texto {
+    color: aliceblue;
+    font-size: 1.2rem;
+    flex: 1;
+}
+
+.media-section img,
+.media-section video,
+.media-section iframe {
+    width: 320px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.card{
+    width: 700px;
+    border: 1px white solid;
+    border-radius: 5px;
+    background-color: #191971;
+}
+.card1{
+    width: 640px;
+    border: 1px white solid;
+    border-radius: 5px;
+    background-color: #191971;
+}
+.card2{
+    width: 700px;
+    border: 1px white solid;
+    border-radius: 5px;
+    background-color: #191971;
+}
+.card3{
+    width: 290px;
+    border: 1px white solid;
+    border-radius: 5px;
+    background-color: #191971;
+}
+.card4{
+    width: 400px;
+    border: 1px white solid;
+    border-radius: 5px;
+    background-color: #191971;
+}
+.card-image{
+    width: 100%;
+}
+.card-description{
+    margin-block: 10px;
+}
+.container-text{
+    padding: 30px;
+}
